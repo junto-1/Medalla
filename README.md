@@ -37,4 +37,4 @@ Elige `medalla` en el menú.
 
 ## Código fuente / Patreon
 
-Medalla es *source-available*: el código fuente completo está disponible para supporters en [Patreon](https://www.patreon.com/junto). El binario de este repositorio es gratuito.
+Medalla es *source-available*: el código fuente completo está disponible para supporters en [Patreon](https://www.patreon.com/c/Junto777). El binario de este repositorio es gratuito.
